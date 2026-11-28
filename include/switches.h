@@ -12,4 +12,9 @@ bool installFuseControlPanel(char inventory[MAX_INVENTORY_CAPACITY], int& invent
                              bool objectives[NUM_OBJECTIVES], int& score);
 bool verifyCabinetCode(const char* enteredCode, const bool objectives[NUM_OBJECTIVES]);
 
+// Lift 2 works normally only when the fuse is installed and the Lift Pass is carried
+bool isLift2Operational(const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
+                        const bool objectives[NUM_OBJECTIVES]);
+
 #endif // SWITCHES_H
+
