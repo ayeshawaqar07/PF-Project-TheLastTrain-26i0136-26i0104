@@ -20,8 +20,10 @@ bool loadGameStateFromFile(const char* filename,
                            char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                            int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR]);
 
-void writeGameSummaryReport(const char* filename,
+// actionLog = dynamically allocated array of text lines (one per successful action)
+bool writeGameSummaryReport(const char* filename,
                             int score, int remainingEnergy, int remainingTime,
-                            const bool objectives[NUM_OBJECTIVES], bool victory);
+                            const bool objectives[NUM_OBJECTIVES], bool victory,
+                            const char (*actionLog)[MAX_LOG_LEN], int logCount, int totalActions);
 
 #endif // LOGGER_H

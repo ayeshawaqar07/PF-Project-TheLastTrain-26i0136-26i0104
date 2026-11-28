@@ -18,6 +18,11 @@ bool loadInitialState(const char* filename,
 bool validateStartingRoom(int startFloor, int startRoom,
                           const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1]);
 
+// Structural reachability check (ignores keys/lift power): rooms reachable from F1-R1
+int countReachableRooms(const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1]);
+
 const char* getEntityName(char entitySymbol);
+const char* getRoomName(int floor, int room);
+char findSymbolByName(const char* word);   // "key" -> '<', "<" -> '<', unknown -> '\0'
 
 #endif // LEVEL_H
