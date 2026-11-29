@@ -22,10 +22,10 @@ int main() {
     // Building Connectivity & Entity Parallel Matrices
     char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1];
     char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM];
-    int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR] = { 0 };
+    int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR] = {{0}};
 
-    const char* mapFile = "data/building.txt";
-    const char* initStateFile = "data/initial-state.txt";
+    const char* mapFile = MAP_FILE;
+    const char* initStateFile = INIT_FILE;
 
     if (!loadBuildingMap(mapFile, horizontalConn, roomEntities, entityCounts)) {
         std::cerr << "Error: Could not load " << mapFile << "\n";
@@ -34,8 +34,14 @@ int main() {
 
     if (!loadInitialState(initStateFile, playerFloor, playerRoom, energy, time, score,
                           inventory, inventoryCount, objectives, emergencyTripsLeft)) {
-        std::cerr << "Error: Could not load " << initStateFile << "\n";
-        return 1;
+        std::cerr << "Warning: Could not load " << initStateFile << ", using built-in defaults.\n";
+    }
+
+    //if reachable rooms are less than total rooms warning displayed
+    int reachable = countReachableRooms(horizontalConn);
+    if (reachable < TOTAL_ROOMS) {
+        std::cerr << "Warning: only " << reachable << " of " << TOTAL_ROOMS
+                  << " rooms are structurally reachable in " << mapFile << "\n";
     }
 
     std::cout << "===========================================\n";
@@ -48,3 +54,4 @@ int main() {
 
     return 0;
 }
+

@@ -1,0 +1,22 @@
+9 9
+abc
+0 5
+1 1
+move 1 3
+move 4 4
+move 9 9
+move x y
+collect <
+use fuse
+unlock 427
+fly away
+collect key
+move 1 2
+collect key
+move 1 3
+move 1 1
+inspect
+save
+move 2 1
+load
+quit
