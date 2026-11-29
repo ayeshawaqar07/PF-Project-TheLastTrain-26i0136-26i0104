@@ -1,0 +1,64 @@
+=========================================
+ THE LAST TRAIN - GAME SUMMARY
+=========================================
+RESULT: VICTORY
+FINAL SCORE: 480 / 520
+REMAINING ENERGY: 12
+REMAINING TIME: 6
+
+OBJECTIVE CHECKLIST:
+  [X] Master Key collected (+10)
+  [X] Clue digit 4 found (+10)
+  [X] Clue digit 2 found (+10)
+  [X] Clue digit 7 found (+10)
+  [X] Cabinet unlocked (427) (+30)
+  [X] Train Key acquired (+10)
+  [X] Passenger rescued (+100)
+  [X] Cat secured (+100)
+  [ ] Fuse installed at Control Panel (+20)
+  [ ] Lift Pass collected (+20)
+  [X] Train prepared and boarded (+100)
+  [X] Full mission victory bonus (+100)
+
+SESSION AUDIT (41 successful actions):
+  1. move 4 2 | Energy=97 Time=48 Score=0
+  2. collect % | Energy=96 Time=47 Score=0
+  3. collect $ | Energy=95 Time=46 Score=0
+  4. move 4 1 | Energy=92 Time=44 Score=0
+  5. use % | Energy=91 Time=43 Score=100
+  6. move 5 1 | Energy=89 Time=42 Score=100
+  7. move 5 2 | Energy=87 Time=41 Score=100
+  8. move 5 3 | Energy=85 Time=40 Score=100
+  9. collect @ | Energy=84 Time=39 Score=100
+  10. move 5 4 | Energy=81 Time=37 Score=100
+  11. collect & | Energy=81 Time=52 Score=100
+  12. move 2 4 | Energy=77 Time=49 Score=100
+  13. move 2 3 | Energy=75 Time=48 Score=100
+  14. move 1 2 | Energy=71 Time=45 Score=100
+  15. collect < | Energy=70 Time=44 Score=110
+  16. move 1 1 | Energy=67 Time=42 Score=110
+  17. move 2 1 | Energy=65 Time=41 Score=110
+  18. move 3 1 | Energy=63 Time=40 Score=110
+  19. move 3 2 | Energy=61 Time=39 Score=110
+  20. move 3 3 | Energy=58 Time=37 Score=110
+  21. use @ | Energy=57 Time=36 Score=210
+  22. move 3 2 | Energy=54 Time=34 Score=210
+  23. inspect | Energy=53 Time=33 Score=220
+  24. move 3 1 | Energy=51 Time=32 Score=220
+  25. move 2 1 | Energy=49 Time=31 Score=220
+  26. move 2 2 | Energy=47 Time=30 Score=220
+  27. move 1 2 | Energy=43 Time=27 Score=220
+  28. move 2 3 | Energy=39 Time=24 Score=220
+  29. move 2 4 | Energy=37 Time=23 Score=220
+  30. move 4 4 | Energy=33 Time=20 Score=220
+  31. move 4 3 | Energy=31 Time=19 Score=220
+  32. inspect | Energy=30 Time=18 Score=230
+  33. move 4 4 | Energy=28 Time=17 Score=230
+  34. move 5 4 | Energy=24 Time=14 Score=230
+  35. move 5 3 | Energy=21 Time=12 Score=230
+  36. move 5 2 | Energy=19 Time=11 Score=230
+  37. move 5 1 | Energy=17 Time=10 Score=230
+  38. inspect | Energy=16 Time=9 Score=240
+  39. unlock 427 | Energy=15 Time=8 Score=280
+  40. move 5 2 | Energy=13 Time=7 Score=280
+  41. use ^ | Energy=12 Time=6 Score=480
